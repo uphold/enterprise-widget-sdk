@@ -1,5 +1,10 @@
 # Changelog
 
+## [@uphold/enterprise-payment-widget-web-sdk@v0.24.0](https://github.com/uphold/enterprise-widget-sdk/releases/tag/@uphold/enterprise-payment-widget-web-sdk@v0.24.0) (2026-12-11)
+
+- Pin release tools and update release-it@21.1.3 [\#82](https://github.com/uphold/enterprise-widget-sdk/pull/82) ([satazor](https://github.com/satazor))
+- Add E2E trade flow [\#78](https://github.com/uphold/enterprise-widget-sdk/pull/78) ([TiagoLsLoureiro](https://github.com/TiagoLsLoureiro))
+
 ## [@uphold/enterprise-payment-widget-web-sdk@v0.23.0](https://github.com/uphold/enterprise-widget-sdk/releases/tag/@uphold/enterprise-payment-widget-web-sdk@v0.23.0) (2026-11-25)
 
 - Add E2E APM flows [\#81](https://github.com/uphold/enterprise-widget-sdk/pull/81) ([nibsa](https://github.com/nibsa))
