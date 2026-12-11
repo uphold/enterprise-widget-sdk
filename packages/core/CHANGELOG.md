@@ -1,5 +1,10 @@
 # Changelog
 
+## [@uphold/enterprise-widget-sdk-core@v0.22.0](https://github.com/uphold/enterprise-widget-sdk/releases/tag/@uphold/enterprise-widget-sdk-core@v0.22.0) (2026-12-11)
+
+- Pin release tools and update release-it@21.1.3 [\#82](https://github.com/uphold/enterprise-widget-sdk/pull/82) ([satazor](https://github.com/satazor))
+- Add E2E trade flow [\#78](https://github.com/uphold/enterprise-widget-sdk/pull/78) ([TiagoLsLoureiro](https://github.com/TiagoLsLoureiro))
+
 ## [@uphold/enterprise-widget-sdk-core@v0.21.0](https://github.com/uphold/enterprise-widget-sdk/releases/tag/@uphold/enterprise-widget-sdk-core@v0.21.0) (2026-11-25)
 
 - Add E2E APM flows [\#81](https://github.com/uphold/enterprise-widget-sdk/pull/81) ([nibsa](https://github.com/nibsa))
