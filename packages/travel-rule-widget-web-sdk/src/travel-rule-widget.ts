@@ -88,6 +88,13 @@ class TravelRuleWidget<TFlow extends TravelRuleWidgetFlow = TravelRuleWidgetFlow
     super.mountIframe(element, mountOptions);
   }
 
+  // Delegate the permissions the travel rule provider's nested iframe needs to connect hardware
+  // wallets: `hid` and `bluetooth` for Ledger, `loopback-network` (and `local-network-access`, its
+  // name before Chrome 145) for Trezor to reach Trezor Suite on 127.0.0.1.
+  protected override getIframeAllowAttribute(): string {
+    return `${super.getIframeAllowAttribute()} web-share 'src'; hid 'src'; bluetooth 'src'; loopback-network 'src'; local-network-access 'src';`;
+  }
+
   /**
    * Adds an event listener for the specified event type. This allows you to listen for
    * and handle events emitted by the travel rule widget during its lifecycle. The available events
