@@ -103,6 +103,18 @@ describe('TravelRuleWidget', () => {
     expect(appendChildSpy).toHaveBeenCalledWith(expect.any(HTMLIFrameElement));
   });
 
+  it('should add the hardware wallet permissions to the iframe allow attribute', () => {
+    const widget = new TravelRuleWidget(session);
+
+    const element = document.createElement('div');
+
+    widget.mountIframe(element);
+
+    expect(element.querySelector('iframe')?.getAttribute('allow')).toBe(
+      "clipboard-write 'src'; clipboard-read 'src'; web-share 'src'; hid 'src'; bluetooth 'src'; loopback-network 'src'; local-network-access 'src';"
+    );
+  });
+
   it('should throw an error if the element is invalid during mounting', () => {
     const widget = new TravelRuleWidget(session);
 
